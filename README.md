@@ -1,16 +1,24 @@
-## Hi there 👋
+### Hi there! I'm [Carlitos](https://github.com/CarlosGonzalez999) 👨‍💻
 
-<!--
-**CarlosGonzalez999/CarlosGonzalez999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<a href="mailto:carlos.gonzalez.gonzalo@gmail.com">
+  <img align="left" alt="Aman's Email" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/gmail.svg" />
+</a>
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img align="right" alt="GIF" src="https://media.giphy.com/media/MC6eSuC3yypCU/giphy.gif" />
+
+<p> 
+✨ Junior developer based in Spain
+<br/>
+🚀 Currently learning and enjoying
+</p>
+
+### 📚 Languages
+![HTML5](https://img.shields.io/badge/-HTML5-black?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/-CSS3-black?style=flat-square&logo=css3)
+![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat-square&logo=javascript)
+
+<hr/>
+
+🌠 From [CarlosGonzalez999](https://github.com/CarlosGonzalez999)
